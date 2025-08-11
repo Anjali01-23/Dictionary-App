@@ -1,0 +1,120 @@
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.searchBox {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.searchBox input {
+  flex: 1;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.searchBox input:focus {
+  border-color: #3498db;
+}
+
+.searchBox button {
+  padding: 10px 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.searchBox button:hover {
+  background-color: #2980b9;
+}
+
+.searchBox button:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #e74c3c;
+  padding: 10px;
+  background-color: #fadbd8;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.showResults {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.word-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.word-header h2 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.speaker-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.phonetic {
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.meaning {
+  margin-bottom: 25px;
+}
+
+.meaning h3 {
+  color: #3498db;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.meaning h4 {
+  margin: 15px 0 5px 0;
+  color: #2c3e50;
+}
+
+.example {
+  color: #7f8c8d;
+  font-style: italic;
+  margin-top: 5px;
+}
+
+.synonyms {
+  margin-top: 15px;
+}
+
+.synonyms p {
+  display: inline;
+  color: #16a085;
+  font-weight: bold;
+}
